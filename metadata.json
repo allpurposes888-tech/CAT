@@ -1,0 +1,6 @@
+{
+  "name": "CAT SKD Privat — Simulasi CPNS",
+  "description": "Simulasi CAT SKD CPNS 110 soal (TWK 30, TIU 35, TKP 45) durasi 100 menit sesuai kisi-kisi BKN terbaru & mode drilling fleksibel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
